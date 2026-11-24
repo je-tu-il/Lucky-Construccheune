@@ -68,6 +68,16 @@
     .board-cell:hover {
       filter: brightness(1.2);
     }
+  
+#lobby-screen > div { width: min(100%, 44rem); }
+#lobby-screen :where(button, input, select) { min-height: 44px; }
+#lobby-screen :where(h1, h2, h3) { text-wrap: balance; }
+:where(button, input, select):focus-visible { outline: 2px solid #f9db95; outline-offset: 3px; }
+#game-screen > * { min-width: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-subtle { animation: none; }
+}
+
   </style>
 </head>
 <body class="bg-darkBg text-slate-100 font-sans min-h-screen flex flex-col selection:bg-amber-500 selection:text-slate-900 overflow-x-hidden">
